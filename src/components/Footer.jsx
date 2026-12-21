@@ -24,6 +24,9 @@ export default function Footer() {
           Instagram · @samknows.ai
         </a>
       </div>
+      <p>
+        <small>Website by lowdevco</small>
+      </p>
     </footer>
   );
 }

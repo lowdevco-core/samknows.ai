@@ -1,3 +1,4 @@
+import ExamAnalyzerGuide from "../../pages/ExamAnalyzerGuide.jsx";
 import OpenJarvisGuide from "../../pages/OpenJarvisGuide.jsx";
 import WifiFixGuide from "../../pages/WifiFixGuide.jsx";
 import ClipForgeGuide from "../../pages/ClipForgeGuide.jsx";
@@ -10,6 +11,15 @@ import DayTraderGuide from "../../pages/DayTraderGuide.jsx";
 
 // Every guide on the site, newest first. Adding one here creates its route (App.jsx) and its homepage card.
 export const GUIDES = [
+  {
+    path: "/exam-paper-analyzer-prompt",
+    Page: ExamAnalyzerGuide,
+    tag: "AI",
+    title:
+      "Exam Paper Analyzer: Find Your Likely Exam Questions with One ChatGPT Prompt (2026)",
+    dek: "Upload 7 years of old question papers, paste one prompt, and get likely questions, marks per chapter and a revision plan, with the years as proof.",
+    meta: "December 21, 2026 · 7 min read",
+  },
   {
     path: "/openjarvis-guide",
     Page: OpenJarvisGuide,

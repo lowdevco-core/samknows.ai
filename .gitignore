@@ -3,3 +3,4 @@ dist
 .claude
 env
 venv
+dist-ssr
