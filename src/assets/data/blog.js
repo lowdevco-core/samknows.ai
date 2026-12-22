@@ -1,3 +1,4 @@
+import JobMarketCertificatesGuide from "../../pages/JobMarketCertificatesGuide.jsx";
 import ExamAnalyzerGuide from "../../pages/ExamAnalyzerGuide.jsx";
 import OpenJarvisGuide from "../../pages/OpenJarvisGuide.jsx";
 import WifiFixGuide from "../../pages/WifiFixGuide.jsx";
@@ -11,6 +12,15 @@ import DayTraderGuide from "../../pages/DayTraderGuide.jsx";
 
 // Every guide on the site, newest first. Adding one here creates its route (App.jsx) and its homepage card.
 export const GUIDES = [
+  {
+    path: "/free-certificates-2027-job-market",
+    Page: JobMarketCertificatesGuide,
+    tag: "Career",
+    title:
+      "3 Free Certificates to Strengthen Your Resume for the 2027 Job Market",
+    dek: "Free training in AI, data analytics and cyber security from EY, Microsoft and Deloitte, with direct links, time estimates and resume lines to copy.",
+    meta: "December 22, 2026 · 8 min read",
+  },
   {
     path: "/exam-paper-analyzer-prompt",
     Page: ExamAnalyzerGuide,

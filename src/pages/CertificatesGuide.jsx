@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import GuideLayout from "../components/GuideLayout.jsx";
 
 const CERTS = [
@@ -258,6 +259,13 @@ export default function CertificatesGuide() {
         moving into AI or development gets more from Anthropic Academy,
         DeepLearning.AI and freeCodeCamp. Finish them properly, then move on to
         the next.
+      </p>
+      <p>
+        Want a short list instead? Start with these{" "}
+        <Link to="/free-certificates-2027-job-market">
+          3 free certificates for the 2027 job market
+        </Link>
+        .
       </p>
       <p>
         Free courses and free certificates aren't always the same thing. Where a
