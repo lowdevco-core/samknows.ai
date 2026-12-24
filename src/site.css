@@ -897,3 +897,54 @@ h3:hover .gz-anchor {
   font-size: 12px;
   word-break: break-all;
 }
+
+/* Photo credit, shown on hover (YuvaAiGuide) */
+.gz-photo {
+  position: relative;
+}
+.gz-photo button {
+  display: block;
+  width: 100%;
+  background: none;
+  padding: 0;
+  border: 0;
+  cursor: help;
+}
+.gz-photo__credit {
+  pointer-events: none;
+  position: absolute;
+  inset: auto 0 0;
+  padding: 10px 14px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--cream);
+  background: rgb(31 26 20 / 0.88);
+  border-radius: 0 0 var(--radius) var(--radius);
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.gz-photo__credit a {
+  color: var(--yellow);
+  background: none;
+}
+.gz-photo:focus-within .gz-photo__credit {
+  pointer-events: auto;
+  opacity: 1;
+}
+@media (hover: hover) {
+  .gz-photo:hover .gz-photo__credit {
+    pointer-events: auto;
+    opacity: 1;
+  }
+}
+.yuva-modules strong {
+  padding-right: 28px;
+}
+
+/* Course site cards use h3 (YuvaAiGuide) */
+.gz-article .gz-cert h3 {
+  margin: 0;
+}
+.gz-article .gz-cert h3 + .gz-cert__topics {
+  margin-bottom: 12px !important;
+}

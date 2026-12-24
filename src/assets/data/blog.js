@@ -1,3 +1,4 @@
+import YuvaAiGuide from "../../pages/YuvaAiGuide.jsx";
 import JobMarketCertificatesGuide from "../../pages/JobMarketCertificatesGuide.jsx";
 import ExamAnalyzerGuide from "../../pages/ExamAnalyzerGuide.jsx";
 import OpenJarvisGuide from "../../pages/OpenJarvisGuide.jsx";
@@ -12,6 +13,14 @@ import DayTraderGuide from "../../pages/DayTraderGuide.jsx";
 
 // Every guide on the site, newest first. Adding one here creates its route (App.jsx) and its homepage card.
 export const GUIDES = [
+  {
+    path: "/yuva-ai-for-all-course",
+    Page: YuvaAiGuide,
+    tag: "Career",
+    title: "YUVA AI for All: Course Details, Languages and Certificate",
+    dek: "What the Government of India's free AI course covers, how long it takes, which languages it comes in and which certificate each official site gives.",
+    meta: "December 24, 2026 · 4 min read",
+  },
   {
     path: "/free-certificates-2027-job-market",
     Page: JobMarketCertificatesGuide,
